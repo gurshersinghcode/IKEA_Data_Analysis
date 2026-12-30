@@ -1,0 +1,53 @@
+# ==========================================
+# IKEA DATA ANALYSIS PROJECT
+# ==========================================
+
+# Tutorial resources and prerequisites
+/Prerequisites/
+
+# Ignore individual dataset files
+/Data/*.csv
+/Data/*.xlsx
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# VS Code workspace settings
+.vscode/
+
+# Jupyter and Python temporary files
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+*.log
+
+# Power BI temporary files
+*.pbitmp
+*.pbix.tmp
+
+# Office temporary files
+~$*
